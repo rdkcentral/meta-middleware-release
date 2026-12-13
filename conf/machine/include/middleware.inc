@@ -9,7 +9,7 @@ RELEASE_NUM = "8.7.3.1"
 
 MW_IPK_PATH ?= "middleware-rel/${RELEASE_NUM}"
 #MW_IPK_SERVER_PATH ?= "${RDK_ARTIFACTS_BASE_URL}/${MW_IPK_PATH}/${RDK_MW_ARCH}/ipks/${BUILD_VARIANT}"
-MW_IPK_SERVER_PATH ?= "https://partners.artifactory.comcast.com/artifactory/middleware-dbg/RDKEMW-28938-Develop/es1-bcm-xumo/ipks/debug"
+MW_IPK_SERVER_PATH ?= "https://partners.artifactory.comcast.com/artifactory/middleware-dbg/RDKEMW-28938-Debug/es1-bcm-xumo/ipks/debug"
 IPK_FEED_URIS += " \ 
                 ${MIDDLEWARE_ARCH}##${MW_IPK_SERVER_PATH} "
 
