@@ -15,6 +15,10 @@ python create_reflabconfigs(){
     # For reflab builds write out to buildConfig.json and reflab.json
     # For non-reflab builds do nothing here
     if build_type == "reflab":
+        # Ensure the directory /var/sky/build exists
+        output_dir = d.getVar("IMAGE_ROOTFS", True)
+        build_path = os.path.join(output_dir, "var", "sky", "build")
+        os.makedirs(build_path, exist_ok=True)
         config_path = os.path.join(build_path, "buildConfig.json")
         config = {
             "build_type": "%s"%conf_build_type,
