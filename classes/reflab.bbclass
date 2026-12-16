@@ -5,7 +5,7 @@ python create_reflabconfigs(){
     import json
     import os
 
-    build_type = (d.getVar("EPG_VARIANT", True) or "prod").lower()
+    build_type = (d.getVar("EPG_VARIANT", True) or "reflab").lower()
     conf_build_type = "reflab"
     country_code = d.getVar("COUNTRY_CODE", True) or ""
     platform_type = d.getVar("PLATFORM_TYPE", True) or ""
